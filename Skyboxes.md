@@ -13,3 +13,10 @@ A list of Skyboxes and how they look
 ### EBX: https://github.com/EmulatorNexus/Venice-EBX/tree/master/Levels/SP_Tank/Lighting/Textures
 ### Image:
 ![](https://cdn.discordapp.com/attachments/797646061141360661/935276261612347492/13729823647097421824_20220124203629_1.png)
+
+# levels/coop_006/sky/sky_coop006_02_d
+### Gradient: levels/coop_006/sky/sky_coop006_gradient_02
+### Alpha: levels/coop_006/sky/sky_coop006_02_a
+### EBX: https://github.com/EmulatorNexus/Venice-EBX/tree/master/Levels/COOP_006/Sky
+### Image:
+![](https://user-images.githubusercontent.com/76592751/150868639-f58341cd-680d-44aa-88c8-799b010d34b7.png)
