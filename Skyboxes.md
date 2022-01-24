@@ -1,4 +1,4 @@
-A list of Skyboxes and how they look:
+A list of Skyboxes and how they look
 
 # levels/testrange_lighting/sky/sky_03_panorama_d
 ### Gradient: levels/testrange_lighting/sky/sky_03_gradient_d
