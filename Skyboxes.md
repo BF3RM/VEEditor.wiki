@@ -19,4 +19,4 @@ A list of Skyboxes and how they look
 ### Alpha: levels/coop_006/sky/sky_coop006_02_a
 ### EBX: https://github.com/EmulatorNexus/Venice-EBX/tree/master/Levels/COOP_006/Sky
 ### Image:
-![](https://user-images.githubusercontent.com/76592751/150868639-f58341cd-680d-44aa-88c8-799b010d34b7.png)
+![](https://user-images.githubusercontent.com/76592751/150869197-c6cb6bbb-97b7-4cc9-aa2b-96431e358297.png)
